@@ -15,6 +15,24 @@ const siteUrl = "https://code-progressive.netlify.app";
 const siteDescription =
   "整理前端、JavaScript、React、Vue、TypeScript、Node.js 與 LeetCode 的學習筆記與實作紀錄。";
 
+// Public notes may refer to local-only plans. Keep their link text, but do not
+// publish links that would lead to pages omitted from the production build.
+function removeCareerBlueprintLinks() {
+  return (tree) => {
+    function visit(node) {
+      if (!node.children) return;
+      node.children = node.children.flatMap((child) => {
+        if (child.type === "link" && child.url.includes("career-blueprint/")) {
+          return child.children;
+        }
+        visit(child);
+        return [child];
+      });
+    }
+    visit(tree);
+  };
+}
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: "__yeah! Code",
@@ -79,6 +97,15 @@ const config = {
       ({
         docs: {
           sidebarPath: "./sidebars.js",
+          // Keep the personal career plan available in local development only.
+          exclude:
+            process.env.NODE_ENV === "production"
+              ? ["**/career-blueprint/**"]
+              : undefined,
+          beforeDefaultRemarkPlugins:
+            process.env.NODE_ENV === "production"
+              ? [removeCareerBlueprintLinks]
+              : [],
         },
         blog: false,
         sitemap: {
