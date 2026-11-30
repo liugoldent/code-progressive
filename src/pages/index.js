@@ -3,7 +3,6 @@ import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
 
-import Heading from "@theme/Heading";
 import styles from "./index.module.css";
 
 const HOME_DESCRIPTION =
@@ -33,11 +32,7 @@ export default function Home() {
       </Head>
       <main className={styles.hero}>
         <div className={styles.hero__content}>
-          <p className={styles.hero__eyebrow}>FRONTEND NOTES · SINCE 2019</p>
-          <Heading as="h1" className={styles.hero__title}>
-            Build with curiosity.
-            <span>寫下每一次理解。</span>
-          </Heading>
+          <h1 className={styles.hero__eyebrow}>FRONTEND NOTES · SINCE 2019</h1>
           <p className={styles.hero__description}>
             從 JavaScript、React、Vue 到前端工程，
             <br className={styles.desktopBreak} />

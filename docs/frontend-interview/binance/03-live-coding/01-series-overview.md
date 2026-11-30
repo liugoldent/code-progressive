@@ -34,9 +34,13 @@ keywords: ["React 現場題", "React 面試實戰題", "React debug 題", "React
 | [第一回：State / Effect / Realtime](/docs/frontend-interview/binance/react-state-effect-live-demo) | 十題：state snapshot、derived state、stale closure、request race、WebSocket dependency、StrictMode cleanup、order book batching、安全重連 | 建立 Hooks 與即時資料的基本 correctness，再挑戰 production lifecycle |
 | [第一回補強：State / Effect / Async 組合題](/docs/frontend-interview/binance/react-state-effect-reinforcement) | 六題：state consistency、derived state、debounce race、loading ownership、subscription closure、WebSocket lifecycle | 把第一回觀念兩兩組合，每題多推導一個 edge case，再銜接第二回 |
 | [第二回：Identity / Render / Concurrent UI](/docs/frontend-interview/binance/react-render-identity-live-demo) | list key、prop 初始化 state、memo reference、Context render、external store、Transition | 看懂「程式沒報錯，但 UI 狀態或效能不對」的進階問題 |
+| [第 1 週：React / TypeScript 基礎判讀](/docs/frontend-interview/binance/react-typescript-code-review-week) | Day 1～7：state、race、key、API 型別邊界、memo、union、即時資料 | 每天一題，先建立預測症狀與最小修正的習慣 |
+| [第 2 週：資料流與 Effect](/docs/frontend-interview/binance/react-typescript-code-review-week-2) | Day 8～14：表單草稿、不可變更新、事件監聽、非同步狀態、DOM 事件、Hook 順序 | 練習辨認 state 歸屬與 Effect 生命週期 |
+| [第 3 週：型別與渲染](/docs/frontend-interview/binance/react-typescript-code-review-week-3) | Day 15～21：reducer union、memo、callback、Context、外部 store、Transition、ref | 分辨型別正確性、資料一致性與渲染效能 |
+| [第 4 週：交易情境整合](/docs/frontend-interview/binance/react-typescript-code-review-week-4) | Day 22～28：WebSocket、order book、查詢快取、樂觀更新、金額精度、重複送單 | 用事件時間線推導較接近交易產品的複合問題 |
 | [Hooks 六題反射題庫](/docs/frontend-interview/binance/react-hooks-six-drills-index) | 30 種 React 內建與第三方 Hook，每種固定六題，共 180 題 | 按 Hook 補洞，從輸出預測一路練到 production edge case 與面試口述 |
 
-剛開始學 React，建議不要依建立日期作答；先做入門篇，再進第一回與第一回補強，最後才做第二回。
+剛開始學 React，建議先做入門篇、第一回與第一回補強，再做第二回。四週判讀題可在掌握基礎後從第 1 週依序練到第 4 週；每題先閉卷回答，再展開解析。
 
 ## 系列觀念地圖
 
